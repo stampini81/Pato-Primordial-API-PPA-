@@ -1,0 +1,22 @@
+.patos-list {
+  background: #232323;
+  color: #e0e0e0;
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 600px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+}
+.patos-list h2 {
+  color: #bfa76f;
+  font-family: 'Cinzel', serif;
+  margin-bottom: 1rem;
+}
+.pato-item {
+  margin-bottom: 0.7rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #444;
+}
+.patos-list.erro {
+  color: #ff6f6f;
+}

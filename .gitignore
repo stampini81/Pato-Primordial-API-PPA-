@@ -45,3 +45,7 @@ docker-compose.override.yml
 
 # Logs
 *.log
+
+# Local test artifacts
+inovador_check.png
+

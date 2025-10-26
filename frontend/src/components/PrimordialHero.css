@@ -1,0 +1,33 @@
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #2c2c2c;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+}
+.hero-img {
+  width: 320px;
+  height: auto;
+  border: 4px solid #bfa76f;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #bfa76f;
+  margin-bottom: 1rem;
+}
+.hero-title {
+  font-size: 2.5rem;
+  color: #bfa76f;
+  font-family: 'Cinzel', serif;
+  margin-bottom: 0.5rem;
+}
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  margin-bottom: 1rem;
+}
+.hero-desc {
+  color: #e0e0e0;
+  font-size: 1rem;
+  text-align: center;
+}

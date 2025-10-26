@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: patos
+      POSTGRES_USER: patos
+      POSTGRES_PASSWORD: patos
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  backend:
+    build: .
+    container_name: pato-primordial-api-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    depends_on:
+      - db
+
+  frontend:
+    build: ./frontend
+    container_name: pato-primordial-api-frontend
+    ports:
+      - "3000:80"
+    environment:
+      - REACT_APP_API_URL=http://backend:8000
+    depends_on:
+      - backend
+    # Do not mount the source on top of the image: we build the static `dist` in the image
+    # and serve it with nginx. Mounting ./frontend would override the built files.
+
+volumes:
+  pgdata:

@@ -1,0 +1,23 @@
+{
+  "drone_serial": "DR-001",
+  "drone_brand": "Skymaster",
+  "drone_manufacturer": "ACME",
+  "drone_country": "BR",
+  "pato": {
+    "id": "pato-0001",
+    "altura": { "value": 1.25, "unit": "m" },
+    "peso": { "value": 12.5, "unit": "kg" },
+    "local": {
+      "city": "São Paulo",
+      "country": "BR",
+      "latitude": -23.5,
+      "longitude": -46.6,
+      "precision": { "value": 5, "unit": "m" }
+    },
+    "status": "desperto",
+    "batimentos_bpm": 95,
+    "mutacoes": 12,
+    "superpoder": { "nome": "Pluma incandescente", "descricao": "Brilha à noite", "classificacao": "raro" }
+  },
+  "timestamp": "2025-10-26T21:00:00Z"
+}

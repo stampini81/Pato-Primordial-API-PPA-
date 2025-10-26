@@ -1,0 +1,24 @@
+.navbar {
+  width: 100%;
+  background: #232323;
+  padding: 0.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar a {
+  color: #bfa76f;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-family: 'Cinzel', serif;
+  transition: color 0.2s;
+}
+.navbar a:hover {
+  color: #fff;
+}

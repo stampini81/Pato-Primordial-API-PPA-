@@ -1,0 +1,11 @@
+weights:
+  w1: 0.25
+  w2: 0.20
+  w3: 0.30
+  w4: 0.15
+  w5: 0.10
+value:
+  base: 10
+  mut_multiplier: 40
+  power_multiplier: 30
+distance_norm_m: 20000
